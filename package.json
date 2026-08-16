@@ -1,0 +1,22 @@
+{
+  "name": "speaker-scope-gate",
+  "version": "0.1.0",
+  "description": "Scope turns and tool authority to the enrolled speaker so overheard speech stays data, with authority bound to verified audio instead of to a diarization label that later windows can reassign.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["diarization", "speaker-verification", "voice-agents", "prompt-injection", "authorization", "audit"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/speaker-scope-gate.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
